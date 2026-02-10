@@ -22,7 +22,12 @@
 /*  ----------------------------------------------------------  */
 * {
     margin: 0;
+    transition:
+            background-color 1s ease,
+            color 1s ease,
+            border-color 1s ease;
 }
+
 body {
     display: flex;
     justify-content: center;
